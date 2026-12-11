@@ -39,7 +39,7 @@ The dataset is not included.
 
 ## Limitations
 - I assumed month 6 is the most recent month and month 1 the oldest.
-- The model settings were not tuned.
-- I did not test how much each new column helps on its own.
+- The model settings were not tuned.  The dials on the settings are honest and reasonable guesses and I did not try changing it one after the other to see how it affects my end score.
+- I did not test how much each new column helps on its own. All the columns were added all at once and not individually to see how it affects the output individually.
 
 
